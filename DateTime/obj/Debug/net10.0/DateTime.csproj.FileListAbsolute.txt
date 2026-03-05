@@ -1,0 +1,14 @@
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/bin/Debug/net10.0/DateTime
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/bin/Debug/net10.0/DateTime.deps.json
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/bin/Debug/net10.0/DateTime.runtimeconfig.json
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/bin/Debug/net10.0/DateTime.dll
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/bin/Debug/net10.0/DateTime.pdb
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/obj/Debug/net10.0/DateTime.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/obj/Debug/net10.0/DateTime.AssemblyInfoInputs.cache
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/obj/Debug/net10.0/DateTime.AssemblyInfo.cs
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/obj/Debug/net10.0/DateTime.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/obj/Debug/net10.0/DateTime.dll
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/obj/Debug/net10.0/refint/DateTime.dll
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/obj/Debug/net10.0/DateTime.pdb
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/obj/Debug/net10.0/DateTime.genruntimeconfig.cache
+/Users/user/Desktop/C# Cource/Day23/Homework/DateTime/obj/Debug/net10.0/ref/DateTime.dll
